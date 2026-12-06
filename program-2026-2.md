@@ -33,7 +33,7 @@
   
 * Прикладные инструменты (для самостоятельного изучения)
    * [i18n многоязычность и локализация, useTranslate()](https://github.com/dmitryweiner/web-lectures/blob/main/old/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81%D1%8B%20%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20React%20i18n.pptx)
-   * [ESLint + Prettier + Husky](https://github.com/dmitryweiner/web-lectures/raw/main/old/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20eslint%20prettier%20husky.pptx)
+   * [ESLint + Prettier + Husky](https://dmitryweiner.github.io/web-lectures/EslintPrettierHusky.html#/)
    * [Webpack](https://dmitryweiner.github.io/web-lectures/Basic%20-%20Webpack.html)
    * [TypeScript + React](https://dmitryweiner.github.io/web-lectures/React%20-%20TypeScript%20with%20React.html)
    * [Как выкладывать сайт в интернет](https://dmitryweiner.github.io/web-lectures/Deploy.html)
@@ -41,7 +41,28 @@
 
 * [Основные принципы дизайна (книга)](src/assets/%D0%94%D0%B8%D0%B7%D0%B0%D0%B8%CC%86%D0%BD_%D0%B4%D0%BB%D1%8F_%D0%9D%D0%95%D0%B4%D0%B8%D0%B7%D0%B0%D0%B8%CC%86%D0%BD%D0%B5%D1%80%D0%BE%D0%B2_%D0%A0%D0%BE%D0%B1%D0%B8%D0%BD_%D0%92%D0%B8%D0%BB%D1%8C%D1%8F%D0%BC%D1%81.pdf)
 * Figma
-* Другие фреймворки
+* Другие БД:
+   * [MongoDB](https://dmitryweiner.github.io/web-lectures/Mongo.html#/)
+   * [ORM Mongoose](https://dmitryweiner.github.io/web-lectures/Mongoose.html#/)
+* Другие фреймворки:
+  * [Vue -  основы](https://dmitryweiner.github.io/web-lectures/Vue.html)
+  * [Vue - библиотеки компонентов](https://dmitryweiner.github.io/web-lectures/Vue%20-%20UI%20Libraries.html)
+  * [Vue - менеджер состояний](https://dmitryweiner.github.io/web-lectures/Vue%20-%20VueX.html)
+   * [Angular](https://dmitryweiner.github.io/web-lectures/Angular.html#/)
+   * [Angular: библиотеки компонентов](https://dmitryweiner.github.io/web-lectures/Angular%20-%20UI%20Libraries.html#/)
+   * [Angular: менеджеры состояния](https://dmitryweiner.github.io/web-lectures/Angular%20-%20State%20Managers.html#/)
+   * [RxJS](https://dmitryweiner.github.io/web-lectures/RxJS.html#/)
+
+* Redux
+   * [Redux](https://dmitryweiner.github.io/web-lectures/Redux%20-%20Basic.html#/)
+   * [Тестирование Redux](https://dmitryweiner.github.io/web-lectures/Redux%20-%20Testing%20Redux.html#/)
+   * [Маршрутизация в Redux](https://dmitryweiner.github.io/web-lectures/Redux%20-%20Router.html)
+   * [Отправка асинхронных запросов с помощью redux-thunk](https://dmitryweiner.github.io/web-lectures/Redux%20-%20Redux%20Thunk.html#/)
+   * [Тестирование redux-thunk](https://dmitryweiner.github.io/web-lectures/Redux%20-%20Testing%20Redux%20Thunk.html#/)
+   * [Redux Saga](https://dmitryweiner.github.io/web-lectures/Redux%20-%20Redux%20Saga.html#/)
+   * [Redux Toolkit](https://dmitryweiner.github.io/web-lectures/Redux%20-%20Redux%20Toolkit.html#/)
+   * [TypeScript + Redux](https://dmitryweiner.github.io/web-lectures/Redux%20-%20TypeScript%20with%20Redux.html#/)
+   * [Борьба с излишними рендерами с помощью reselect](https://dmitryweiner.github.io/web-lectures/Redux%20-%20UseMemo%20reselect.html#/)
 
 ---
 
