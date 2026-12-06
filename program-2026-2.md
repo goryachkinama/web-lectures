@@ -20,7 +20,7 @@
 * Продвинутый фронт
    * Лекция 8. Работа с REST API на клиенте. [Запросы в сеть. Fetch](https://dmitryweiner.github.io/web-lectures/React%20-%20Network.html). [Tanstack. React Query. Надстройки браузера для работы с запросами](https://dmitryweiner.github.io/web-lectures/React%20-%20Query.html)
    * Лекция 9. Подготовка клиентской части проекта: описание типов, [маршрутизация](https://dmitryweiner.github.io/web-lectures/React%20-%20Router.html), контекст в React
-   * Лекция 10 NextJS и server-side-rendering
+   * [Лекция 10. NextJS и server-side-rendering](https://habr.com/ru/companies/auriga/articles/786912/)
    * [Лекция 11. Библиотеки готовых компонентов](https://dmitryweiner.github.io/web-lectures/React%20-%20Component%20libraries.html)
    * Лекция 12. Разработка блока аутентификации: формы, запросы в сеть (токены, куки, шифрование). 
    * [Лекция 13. Валидация форм](https://dmitryweiner.github.io/web-lectures/React%20-%20Form%20validation.html). [Валидация с библиотекой final-form](https://dmitryweiner.github.io/web-lectures/React%20-%20Final-form.html)
